@@ -1,0 +1,54 @@
+{
+  "background.js": {
+    "path": "background.js",
+    "sha256": "b1a9634a7192c93c7ab9a7155954672548e9c55d6ec7710262ffe937973770e4"
+  },
+  "icon128.png": {
+    "path": "icon128.png",
+    "sha256": "5d41445d15b2413c11f715900ffc98a8a4ec677d73282f4c470bcbc85366b4a6"
+  },
+  "icon16.png": {
+    "path": "icon16.png",
+    "sha256": "dd935a65b95a23dd49675dc8b674583b9eb391092968d63f75c38a8559a8cb07"
+  },
+  "icon48.png": {
+    "path": "icon48.png",
+    "sha256": "c33c60e11e283a80b62e7670080647d4178be4ec3fc277864e9d7c8b60562d9b"
+  },
+  "manifest.json": {
+    "path": "manifest.json",
+    "sha256": "27cb93972c42195cfe4bdcc3fe10b2356c070418d693e6709d92d092c201faa4"
+  },
+  "manifest.json.before-diagnostics.bak": {
+    "path": "repair-history/manifest.json.before-diagnostics.bak",
+    "sha256": "c98e59ec6c2bf2067a9f13a3258e2a53c3e47c96fc14bb2bfb73212391136dcd"
+  },
+  "tweet_removal_tool.js": {
+    "path": "tweet_removal_tool.js",
+    "sha256": "cbcc05213c875275023a143bffdf2ae8a700fb52b84ba439366f2ec85e5338c4"
+  },
+  "tweet_removal_tool.js.before-deletion-verification.bak": {
+    "path": "repair-history/tweet_removal_tool.js.before-deletion-verification.bak",
+    "sha256": "6db4d7020bd20ec3d5c8d2451ffd6b0e94ccf4a3b2da3df78062319ae74cd4b3"
+  },
+  "tweet_removal_tool.js.before-diagnostics.bak": {
+    "path": "repair-history/tweet_removal_tool.js.before-diagnostics.bak",
+    "sha256": "a8621dafafe10b8ce3421c52e908065064763c896734a87f543f7f1c0bc13615"
+  },
+  "tweet_removal_tool.js.before-empty-ack.bak": {
+    "path": "repair-history/tweet_removal_tool.js.before-empty-ack.bak",
+    "sha256": "0415d57ca10cb12b79dd9ad52b43b1a3b304c47ab280921db5927f5d9812d0f0"
+  },
+  "tweet_removal_tool.js.before-endpoint-fix.bak": {
+    "path": "repair-history/tweet_removal_tool.js.before-endpoint-fix.bak",
+    "sha256": "1e89de5d3b441e8a84ce6e88959175525e3edcd84360f4b041c7c55b399ab41e"
+  },
+  "tweet_removal_tool.js.before-parser-fix.bak": {
+    "path": "repair-history/tweet_removal_tool.js.before-parser-fix.bak",
+    "sha256": "91b4f8fbc343ff1e63925322da3b98bfe1c4803c59ba7790f2a37abda5f69690"
+  },
+  "tweet_removal_tool.js.before-profile-fallback.bak": {
+    "path": "repair-history/tweet_removal_tool.js.before-profile-fallback.bak",
+    "sha256": "6c4adbeb157478d69aa28600ad18421b52ecee575a4bd7a0a1e8a6e12fe61297"
+  }
+}
