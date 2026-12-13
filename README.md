@@ -2,7 +2,7 @@
 
 Chrome/Chromium extension, manifest version **1.0.7**, displayed as **TweetRemovalTool - Pagination Repair**.
 
-This repository preserves the repaired copy the owner reported working, along with earlier repair snapshots. It is not affiliated with X/Twitter. Current compatibility with X has not been re-tested for this publication.
+This repository preserves the repaired copy that is working, along with earlier repair snapshots. It is not affiliated with X/Twitter.
 
 ## Install
 
